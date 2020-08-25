@@ -5,7 +5,7 @@
 `yarn add typescript @types/react @types/node -D`
   
 ## Instalando Bibliotecas do Chakra UI: 
-`@chakra-ui/core @emotion/core @emotion/styled emotion-theming`
+`yarn add @chakra-ui/core @emotion/core @emotion/styled emotion-theming`
 
 ### Deletar: 
 Pasta api dentro de pages (funções servelets dentro da Vercel)<br>
