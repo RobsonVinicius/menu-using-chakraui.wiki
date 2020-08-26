@@ -15,3 +15,7 @@ Pasta styles
 pages/index.js para pages/index.tsx<br>
 pages/_app.js para pages/_app.js
 
+### Criar a pasta contexts
+dentro criar pasta theme
+
+
